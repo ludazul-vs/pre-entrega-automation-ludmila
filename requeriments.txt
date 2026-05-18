@@ -1,0 +1,4 @@
+selenium    #Controla el navegador (abrir Chrome, hacer clics, escribir)
+pytest      #Ejecuta los tests y muestra los resultados
+pytest-html      #Genera el reporte en HTML (reporte.html)
+webdriver-manager        #Descarga automáticamente el controlador de Chrome

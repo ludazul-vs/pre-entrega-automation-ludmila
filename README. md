@@ -1,0 +1,28 @@
+# Proyecto de Automatización - SauceDemo
+
+## Propósito
+Automatizar pruebas en la página saucedemo.com 
+
+## Tecnologías usadas
+- Python
+- Selenium WebDriver
+- Pytest
+
+## Cómo instalar
+1. Instalar las librerías:
+pip install -r requirements.txt
+
+## Cómo ejecutar los tests
+pytest test_saucedemo.py -v --html=reports/reporte.html
+
+text
+
+## Qué prueba cada test
+| Test | Qué verifica |
+|------|--------------|
+| test_01_login_exitoso | Que se pueda iniciar sesión |
+| test_02_verificar_catalogo | Que los productos aparezcan |
+| test_03_agregar_al_carrito | Que se pueda agregar un producto al carrito |
+
+## Autor
+Ludmila Azul Vallejos 
